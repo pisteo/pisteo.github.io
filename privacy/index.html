@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pisteo privacy</title>
+    <style>
+      /* The invite page's Snowfield colours, as a page to read */
+      :root { --bg: #F4F6F8; --card: #FFFFFF; --text: #142336; --muted: #3E5062; --link: #22618A; --line: #D5DDE4; }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #0B1522; --card: #142336; --text: #F3F6F8; --muted: #C5D1DA; --link: #8EC5EA; --line: #2C3E52; }
+      }
+      body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      main { background: var(--card); border-radius: 22px; padding: 28px 24px; margin: 16px auto; max-width: 640px; }
+      h1 { font-size: 26px; line-height: 1.2; margin: 0 0 4px; }
+      h2 { font-size: 18px; margin: 28px 0 6px; }
+      p, li { color: var(--muted); }
+      p { margin: 0 0 12px; }
+      ul { margin: 0 0 12px; padding-left: 20px; }
+      li { margin-bottom: 6px; }
+      a { color: var(--link); }
+      .updated { font-size: 14px; }
+      table { border-collapse: collapse; width: 100%; margin: 0 0 12px; font-size: 15px; }
+      th, td { text-align: left; vertical-align: top; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line); color: var(--muted); }
+      th { color: var(--text); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Pisteo privacy</h1>
+      <p class="updated">Last updated 4 December 2026</p>
+      <p>Pisteo is an iPhone app for a group of friends on a ski holiday: see your crew on the mountain, route over lifts and runs, and plan the day. This page says what the app keeps about you, who can see it, and how to remove it.</p>
+
+      <h2>The short version</h2>
+      <ul>
+        <li>Your location goes to your crew only while you are sharing, and you can pause any time.</li>
+        <li>There is no advertising, no tracking across other apps and no analytics service from anyone else in Pisteo. The app counts how it is used, without saying who you are, and you can turn that off in Settings.</li>
+        <li>You can delete your account and its data from inside the app: Settings, Delete my account and data.</li>
+      </ul>
+
+      <h2>What Pisteo keeps</h2>
+      <table>
+        <tr><th>What</th><th>Why, and who sees it</th></tr>
+        <tr><td>Your account: a random account identifier, or your Apple sign-in identifier and the name Apple shares if you choose Sign in with Apple</td><td>To keep your crews, days and pass with you. Only you and the service see the identifier. Your name is shown to people in your crews and to friends.</td></tr>
+        <tr><td>Your profile: display name, handle, picture colour, level, discipline, home resort and any short bio you add</td><td>To show you to friends and crews. You choose who sees your profile.</td></tr>
+        <tr><td>Your location</td><td>While you share with a crew, in the hours you chose, your position is sent to the crew’s server so the people in that crew can see you. Only the latest position is kept for each person. Pausing stops it. Your location on the map is otherwise used on your iPhone only.</td></tr>
+        <tr><td>Your ski days: the runs and lifts, times, distances, speed, a route line, a title and a note</td><td>Recorded on your iPhone, and sent to the service when you publish a day. Each day has an audience you set: only you, friends, a crew or public. A crew’s day totals are shown to the crew unless you hide them.</td></tr>
+        <tr><td>Photos you add to a day</td><td>Stored privately. They are shown to those who can see that day, never to the public from a public day.</td></tr>
+        <tr><td>Crews, friends, ride plans, answers and comments</td><td>To make the features work. People in the same crew, plan or friendship see what you add there.</td></tr>
+        <tr><td>Your iPhone’s notification token</td><td>To send you the notices you allow, such as a plan starting. It is removed when you leave or delete your account.</td></tr>
+        <tr><td>Your Pisteo pass: Apple’s identifiers for your purchase, its product, dates and status</td><td>To unlock the pass on your account and keep it in step with the App Store. Pisteo never sees your card or payment details; Apple handles payment.</td></tr>
+        <tr><td>Reports and blocks you make</td><td>So a report can be looked into, and so a person you block stays out of your view.</td></tr>
+      </table>
+      <p>If we ban an account for breaking the community rules, we keep a scrambled code made from its Apple sign-in, so that Apple ID can’t be used again. We also keep the handle, the reason and the date.</p>
+
+      <h2>Anonymous usage counts</h2>
+      <p>Pisteo counts how often parts of the app are used, so that its makers can see what works. It counts how often Pisteo is opened in a day (once a day), how often the Pisteo pass screen is shown and where it was opened from, which purchase option was chosen and whether the purchase went through, and which features are used: recording a day, routing, making or joining a crew, making a ride plan, the 3D view, adding photos and downloading a resort.</p>
+      <p>Each count is a day, a name, a detail and a number. The detail is, for example, where the pass screen was opened from, which purchase option was chosen or which feature was used. No account, no device and no location is in them, and no time of day. They are sent about once a day, and only from an iPhone that already has an account in the app. The service notes for up to a day that an account sent counts, as it does for every request, but it does not keep what was in them next to that note. While few people use Pisteo, the people who run it could sometimes work out whose counts they are, by comparing them with what else they can see about that day. The counts of each day are kept for 90 days.</p>
+      <p>These counts are on by default. To turn them off, open Settings and turn off Share anonymous usage counts: what is waiting on your iPhone is deleted, and nothing more is counted or sent.</p>
+
+      <h2>Who else handles it</h2>
+      <ul>
+        <li><b>Supabase</b> hosts Pisteo’s service, in Frankfurt, Germany (European Union).</li>
+        <li><b>Apple</b> provides Sign in with Apple, push notifications and the App Store, under Apple’s own privacy terms.</li>
+        <li>Pisteo does not sell your information and does not share it with advertisers or data brokers.</li>
+      </ul>
+
+      <h2>How long it is kept</h2>
+      <ul>
+        <li>A crew that has ended is deleted every hour, with everything in it.</li>
+        <li>An anonymous account that is in no crew and has not been used for 30 days is deleted.</li>
+        <li>Reports are deleted after 90 days.</li>
+        <li>Records of purchases (Apple’s identifiers, dates and what the service did with them) are kept so a pass can be restored, moved and refunded correctly, and for accounting.</li>
+        <li>When an admin removes or changes something, the service keeps a record of it for 2 years. The record holds what was removed (for example the words of a comment, a profile name or bio, or a day’s title and note), the reason, and the account it names. For an account an admin deleted, it also holds the account’s identifier, handle, the crews it was in and the paths of its photos. A reason for giving or ending someone’s access, or for suspending an account, is kept in the same way.</li>
+        <li>A ban’s record is kept for 2 years, then deleted.</li>
+        <li>Apart from that, everything else stays until you delete it or your account.</li>
+      </ul>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li><b>Pause sharing</b> any time in the crew screen, or turn location off in your iPhone’s Settings.</li>
+        <li><b>Turn off usage counts</b>: Settings, Share anonymous usage counts.</li>
+        <li><b>Change who sees your days</b>, or delete a day, in the app.</li>
+        <li><b>Delete your account and its data</b>: Settings, Delete my account and data. This removes your profile, days, photos, crew places and plans. Reports are kept for up to 90 days, and the record of an admin’s action stays for 2 years. Deleting your account does not cancel a subscription: stop it first in your Apple ID subscriptions (Manage subscription).</li>
+        <li><b>Ask us:</b> to see or correct what we hold, or if you have a question about this page, write to <a href="mailto:shwartzshahar23@gmail.com">shwartzshahar23@gmail.com</a>.</li>
+      </ul>
+
+      <h2>Map data and licences</h2>
+      <p>The runs, lifts and places on Pisteo’s maps come from OpenStreetMap, through OpenSkiMap. © OpenStreetMap contributors. That data is available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database Licence (ODbL)</a>.</p>
+      <p>The resort maps Pisteo saves on your iPhone are made from that data. They are public, and anyone may use them under the same licence: <a href="https://toidsgzwimtradxheeul.supabase.co/storage/v1/object/public/packs/production/">the resort maps</a>.</p>
+      <p>The base map under them is <a href="https://openfreemap.org">OpenFreeMap</a>, © <a href="https://openmaptiles.org">OpenMapTiles</a>, with data from OpenStreetMap.</p>
+      <p>The 3D relief comes from <a href="https://mapterhorn.com/attribution">Mapterhorn</a> and the open elevation sources it lists there, each credited under its own licence. Lines on the map can be wrong, incomplete or out of date, and Pisteo is not a safety device.</p>
+
+      <h2>Children</h2>
+      <p>Public ride plans are for adults only, and your profile says whether you are one.</p>
+
+      <h2>Changes</h2>
+      <p>If this page changes in a way that matters, the date at the top changes and the app tells you.</p>
+    </main>
+  </body>
+</html>
