@@ -28,12 +28,12 @@
   <body>
     <main>
       <h1>Pisteo privacy</h1>
-      <p class="updated">Last updated 4 December 2026</p>
-      <p>Pisteo is an iPhone app for a group of friends on a ski holiday: see your crew on the mountain, route over lifts and runs, and plan the day. This page says what the app keeps about you, who can see it, and how to remove it.</p>
+      <p class="updated">Last updated 19 December 2026</p>
+      <p>Pisteo is an iPhone app for friends on a ski holiday: see your friends and your trip on the mountain, route over lifts and runs, record your day and plan the day together. This page says what the app keeps about you, who can see it, and how to remove it.</p>
 
       <h2>The short version</h2>
       <ul>
-        <li>Your location goes to your crew only while you are sharing, and you can pause any time.</li>
+        <li>Your live position goes only to the people who may see it: your friends, if you said yes; the people going on a trip with you, on the trip’s days; and the riders of a ride plan while it is live. It is shared only inside a resort’s area, and you can stop it any time with Ghost mode. Who sees what is described under live sharing below.</li>
         <li>There is no advertising, no tracking across other apps and no analytics service from anyone else in Pisteo. The app counts how it is used, without saying who you are, and you can turn that off in Settings.</li>
         <li>You can delete your account and its data from inside the app: Settings, Delete my account and data.</li>
       </ul>
@@ -41,21 +41,45 @@
       <h2>What Pisteo keeps</h2>
       <table>
         <tr><th>What</th><th>Why, and who sees it</th></tr>
-        <tr><td>Your account: a random account identifier, or your Apple sign-in identifier and the name Apple shares if you choose Sign in with Apple</td><td>To keep your crews, days and pass with you. Only you and the service see the identifier. Your name is shown to people in your crews and to friends.</td></tr>
-        <tr><td>Your profile: display name, handle, picture colour, level, discipline, home resort and any short bio you add</td><td>To show you to friends and crews. You choose who sees your profile.</td></tr>
-        <tr><td>Your location</td><td>While you share with a crew, in the hours you chose, your position is sent to the crew’s server so the people in that crew can see you. Only the latest position is kept for each person. Pausing stops it. Your location on the map is otherwise used on your iPhone only.</td></tr>
-        <tr><td>Your ski days: the runs and lifts, times, distances, speed, a route line, a title and a note</td><td>Recorded on your iPhone, and sent to the service when you publish a day. Each day has an audience you set: only you, friends, a crew or public. A crew’s day totals are shown to the crew unless you hide them.</td></tr>
+        <tr><td>Your account: a random account identifier, or your Apple sign-in identifier and the name Apple shares if you choose Sign in with Apple</td><td>To keep your friends, trips, days and pass with you. Only you and the service see the identifier. Your name is shown to your friends and to the people on your trips and plans. Trips and sharing with friends need Sign in with Apple.</td></tr>
+        <tr><td>Your profile: display name, handle, picture colour, level, discipline, home resort, any short bio you add, and whether you said you are 18 or older</td><td>To show you to friends and the people on your trips. You choose who sees your profile.</td></tr>
+        <tr><td>Your live position: where you are, when, your height, speed and direction, and what you are doing (on a lift, on a run, walking or still; on a lift, which one and when you reach the top; where you are heading and when you must leave for the last lift, when you share them)</td><td>Sent to the service while you are inside a resort’s area, so that the people who may see you can see it (see live sharing below). Only your latest position is kept, for about 4 hours. It is kept while you are at a resort even when nobody is looking, and outside lift hours, but it is sent only as your settings allow, and one older than 20 minutes is not shown to anyone. With Ghost mode on, nothing is sent and the latest position is deleted (see live sharing for the one exception, a family trip). Your location on the map is otherwise used on your iPhone only.</td></tr>
+        <tr><td>Other people’s positions, on your iPhone</td><td>The positions your iPhone receives are kept on it while the map or the Friends page is open, and for 2 minutes after, so the map does not start empty. If Pisteo is closed before then, they are deleted when it next opens, at most 4 hours later. One older than 20 minutes is not shown.</td></tr>
+        <tr><td>Being at a resort today</td><td>Off unless you turn on “Show friends I’m at the resort” in your profile. Then your friends who show theirs too see that you are at a resort today: which resort, whether you are on the mountain or at après, and roughly which part of it. Never a position. It lasts an hour after your iPhone last said so. It is shown only while you share with friends: it is hidden from a person on your “Not with…” list, and from everyone while you share with your trips only or use Ghost mode.</td></tr>
+        <tr><td>Your live sharing settings: Ghost mode, sharing with friends, the “Not with…” list, when you share (only when lifts are open, or always) and when you answered the question about sharing</td><td>To decide who gets your position. Only you see them.</td></tr>
+        <tr><td>A count of how many position messages your account sent each day</td><td>To keep sharing within the service’s daily limits. Kept for 40 days. Only the people who run Pisteo see it.</td></tr>
+        <tr><td>Trips: the title, resort, dates and who is on it (name, colour, level, the routing choices for each person, arrival and departure dates, and whether they are going, invited or said no)</td><td>Everyone invited to the trip sees this, as well as the people going and the organisers. A person who said no is still listed, as not going, to everyone who sees the trip.</td></tr>
+        <tr><td>Trip logistics: the lodge’s name and place, travel notes, the meeting point and emergency notes</td><td>Shown only to the people going and the organisers. Deleted from the service 30 days after the trip ends. Each member’s iPhone keeps a copy so it can be read offline, and deletes it 30 days after the trip ends too.</td></tr>
+        <tr><td>Your days on a trip: each day’s distance on runs and off them, height skied and climbed on lifts, top speed, time on runs and lifts, runs and lift rides, the longest run, the highest point and the names of the runs you skied</td><td>While you record at the resort of a trip you are going on, on one of its days, your iPhone sends these totals to that trip, unless Ghost mode is on. While Ghost mode is on, nothing is sent; what waited is sent when you turn it off, unless the trip has ended by then. They are shown on the trip’s leaderboard to the people going, except a person you blocked or who blocked you. If your stats are hidden on the trip, or you are no longer going on it, only you see your days there. They are kept until the trip is deleted or you delete your account.</td></tr>
+        <tr><td>Your ski days: the runs and lifts, times, distances, speed, a route line, a title and a note</td><td>Recorded on your iPhone, and sent to the service only when you share a day. When you share it, you choose who sees it: your friends, or anyone with a profile (only if you are 18 or older). You can keep the top speed or the route line back. A day shared before with a group, which Pisteo no longer has, is now seen by you only.</td></tr>
         <tr><td>Photos you add to a day</td><td>Stored privately. They are shown to those who can see that day, never to the public from a public day.</td></tr>
-        <tr><td>Crews, friends, ride plans, answers and comments</td><td>To make the features work. People in the same crew, plan or friendship see what you add there.</td></tr>
-        <tr><td>Your iPhone’s notification token</td><td>To send you the notices you allow, such as a plan starting. It is removed when you leave or delete your account.</td></tr>
+        <tr><td>Friends, follows, ride plans, answers, comments and nudges to trip-mates</td><td>To make the features work. People in the same friendship, trip or plan see what you add there. A ride plan has its own audience: the trip it is for, your friends, only the people you invite, or anyone with a profile (only if you are 18 or older).</td></tr>
+        <tr><td>Your iPhone’s notification token, and which version of Pisteo it runs</td><td>To send you the notices you allow, such as a plan starting, and only the kinds your version knows. It is removed when you sign out of that iPhone or delete your account.</td></tr>
         <tr><td>Your Pisteo pass: Apple’s identifiers for your purchase, its product, dates and status</td><td>To unlock the pass on your account and keep it in step with the App Store. Pisteo never sees your card or payment details; Apple handles payment.</td></tr>
-        <tr><td>Reports and blocks you make</td><td>So a report can be looked into, and so a person you block stays out of your view.</td></tr>
+        <tr><td>Reports and blocks you make</td><td>So a report can be looked into, and so a person you block stays out of your view and you out of theirs.</td></tr>
+        <tr><td>The sharing log, on your iPhone only</td><td>For each hour: how many positions your iPhone found and sent, how often it woke at a lift station, and the battery level. No position is in it. It stays on your iPhone for 48 hours, and you read it in Settings, Live sharing. It is emptied when you delete your account.</td></tr>
       </table>
+      <p>A trip’s invite link works for 7 days. Anyone signed in who has it sees the trip’s title, resort and dates, the first organiser’s name, how many are going and whether it is a family trip, before they join. Joining or making a trip needs the Pisteo pass.</p>
       <p>If we ban an account for breaking the community rules, we keep a scrambled code made from its Apple sign-in, so that Apple ID can’t be used again. We also keep the handle, the reason and the date.</p>
 
+      <h2>Live sharing with friends and trips</h2>
+      <p>Pisteo asks you once, in the app, whether to share your live position with your friends. You can say yes to friends, or choose only your trips. If you have not said that you are 18 or older, Pisteo starts you on your trips only, and only you can change that. Until you answer, your friends do not see you. The people on a trip or a live ride plan with you do, because that is what those are for. You change all of this in Settings, Live sharing.</p>
+      <ul>
+        <li><b>Your friends.</b> If you share with friends, each of your friends sees your position, the time and what you are doing (on a lift, on a run, walking or still), without asking you again each time. A friend gets it at most every 30 seconds, however their app asks for it. Turn off Share with friends to stop all of them, or add one person to “Not with…”.</li>
+        <li><b>Your trip, on its days.</b> On a day of a trip you are both going on, and while you are at the trip’s resort, the people going see you whether or not they are your friends, whatever you choose for friends. They get your position at most every 5 seconds, with everything listed above, such as where you are heading.</li>
+        <li><b>Riders of a live ride plan.</b> While a ride plan you host or are confirmed on is live, its host and confirmed riders see you in the same way, at most every 5 seconds, whether or not they are your friends. It ends when the plan ends, or when you leave the trip the plan is for.</li>
+        <li><b>“Not with…”.</b> A person on this list sees nothing of your position: not as a friend, not on a trip and not on a plan you ride together. A block does the same, either way.</li>
+        <li><b>Only inside a resort’s area.</b> Your position is shared only while you are inside a resort’s area: its map and about 2 km around it. When you leave it, your iPhone asks the service to remove your position; if that does not get through, the position stops being shown after 20 minutes.</li>
+        <li><b>Lift hours or always.</b> By default your position is shared only while the lifts of that resort are open. If you choose always, it is shared at any hour, but still only inside the resort’s area.</li>
+        <li><b>How long a position shows.</b> A position older than 20 minutes is not shown to anyone, on the map or in a list. The service keeps only the latest position of each person, for about 4 hours, and then deletes it.</li>
+        <li><b>Ghost mode.</b> Turn on Ghost mode, on the map or in Settings, Live sharing, and you are hidden from everyone: your iPhone sends nothing, nobody is sent your position, the one the service kept is deleted, and your trip days wait on your iPhone. It works without a connection.</li>
+        <li><b>Family trips.</b> On the days of a family trip you are going on, its organisers can read your latest position, at any hour and at any resort, and you are sent to no one else, friends included. Sharing with your trips only does not stop the organisers. With Ghost mode on, your iPhone sends nothing, but the last position the service kept before you turned it on is not deleted on those days: the organisers can still see it until it is 20 minutes old. Putting an organiser on “Not with…”, or blocking them, stops them seeing you.</li>
+        <li><b>How to stop.</b> Ghost mode, turning off Share with friends, “Not with…”, or turning off location for Pisteo in Settings.</li>
+      </ul>
+
       <h2>Anonymous usage counts</h2>
-      <p>Pisteo counts how often parts of the app are used, so that its makers can see what works. It counts how often Pisteo is opened in a day (once a day), how often the Pisteo pass screen is shown and where it was opened from, which purchase option was chosen and whether the purchase went through, and which features are used: recording a day, routing, making or joining a crew, making a ride plan, the 3D view, adding photos and downloading a resort.</p>
-      <p>Each count is a day, a name, a detail and a number. The detail is, for example, where the pass screen was opened from, which purchase option was chosen or which feature was used. No account, no device and no location is in them, and no time of day. They are sent about once a day, and only from an iPhone that already has an account in the app. The service notes for up to a day that an account sent counts, as it does for every request, but it does not keep what was in them next to that note. While few people use Pisteo, the people who run it could sometimes work out whose counts they are, by comparing them with what else they can see about that day. The counts of each day are kept for 90 days.</p>
+      <p>Pisteo counts how often parts of the app are used, so that its makers can see what works. It counts how often Pisteo is opened in a day (once a day); how often the Pisteo pass screen is shown or closed without buying, and where it was opened from; which purchase option was chosen and whether the purchase went through or was cancelled; when Restore purchases is tapped; and which features are used: recording a day, routing, making or joining a trip, making a ride plan, the 3D view, adding photos and downloading a resort.</p>
+      <p>Each count is a day, a name, a detail and a number. The detail is, for example, where the pass screen was opened from, which purchase option was chosen or which feature was used. No account, no device and no location is in them, and no time of day. They are sent about once a day, and only from an iPhone that already has an account in the app. The service notes for up to a day that an account sent counts, as it does for every request, but it does not keep what was in them next to that note. While few people use Pisteo, the people who run it could sometimes work out whose counts they are, by comparing them with what else they can see about that day. The counts of each day are kept for 90 days, then added into totals for the month.</p>
       <p>These counts are on by default. To turn them off, open Settings and turn off Share anonymous usage counts: what is waiting on your iPhone is deleted, and nothing more is counted or sent.</p>
 
       <h2>Who else handles it</h2>
@@ -67,21 +91,25 @@
 
       <h2>How long it is kept</h2>
       <ul>
-        <li>A crew that has ended is deleted every hour, with everything in it.</li>
-        <li>An anonymous account that is in no crew and has not been used for 30 days is deleted.</li>
+        <li>Your live position is kept for about 4 hours, then deleted. Only the latest position of each person is kept, and one older than 20 minutes is not shown. With Ghost mode on it is deleted at once, except on the days of a family trip you are going on.</li>
+        <li>Other people’s positions on your iPhone are kept while the map or the Friends page is open, and for 2 minutes after.</li>
+        <li>The sharing log on your iPhone keeps the last 48 hours.</li>
+        <li>The count of position messages your account sent each day is kept for 40 days.</li>
+        <li>A trip’s logistics (lodge, notes, meeting point, emergency notes) are deleted 30 days after the trip ends, from the service and from each iPhone. The trip itself, who was on it and its days are kept until an organiser deletes the trip; your own part of it goes when you delete your account.</li>
+        <li>An anonymous account (one not signed in with Apple) that has not been used for 30 days, and has no Pisteo pass, is deleted.</li>
         <li>Reports are deleted after 90 days.</li>
         <li>Records of purchases (Apple’s identifiers, dates and what the service did with them) are kept so a pass can be restored, moved and refunded correctly, and for accounting.</li>
-        <li>When an admin removes or changes something, the service keeps a record of it for 2 years. The record holds what was removed (for example the words of a comment, a profile name or bio, or a day’s title and note), the reason, and the account it names. For an account an admin deleted, it also holds the account’s identifier, handle, the crews it was in and the paths of its photos. A reason for giving or ending someone’s access, or for suspending an account, is kept in the same way.</li>
+        <li>When an admin removes or changes something, the service keeps a record of it for 2 years. The record holds what was removed (for example the words of a comment, a profile name or bio, or a day’s title and note), the reason, and the account it names. For an account an admin deleted, it also holds the account’s identifier, handle, the trips it was on and the paths of its photos. A reason for giving or ending someone’s access, or for suspending an account, is kept in the same way.</li>
         <li>A ban’s record is kept for 2 years, then deleted.</li>
         <li>Apart from that, everything else stays until you delete it or your account.</li>
       </ul>
 
       <h2>Your choices</h2>
       <ul>
-        <li><b>Pause sharing</b> any time in the crew screen, or turn location off in your iPhone’s Settings.</li>
+        <li><b>Stop sharing</b> any time: Ghost mode, turning off Share with friends or adding a person to “Not with…” in Settings, Live sharing, or turning off location for Pisteo in Settings. On a family trip’s days, see live sharing above.</li>
         <li><b>Turn off usage counts</b>: Settings, Share anonymous usage counts.</li>
-        <li><b>Change who sees your days</b>, or delete a day, in the app.</li>
-        <li><b>Delete your account and its data</b>: Settings, Delete my account and data. This removes your profile, days, photos, crew places and plans. Reports are kept for up to 90 days, and the record of an admin’s action stays for 2 years. Deleting your account does not cancel a subscription: stop it first in your Apple ID subscriptions (Manage subscription).</li>
+        <li><b>Change who sees your days</b>, stop sharing a day, or delete it, in the app.</li>
+        <li><b>Delete your account and its data</b>: Settings, Delete my account and data. This removes your account, profile, shared days, photos, comments, friends, blocks, your place on every trip, your days on trips’ leaderboards, your answers to plans, your live position and your live sharing settings, and on your iPhone your settings, stats and resort maps. If you are the only organiser of a trip, it goes to someone else going on it; if nobody can take it over, the trip is deleted. Reports are kept for up to 90 days, and the record of an admin’s action stays for 2 years. Deleting your account does not cancel a subscription: stop it first in your Apple ID subscriptions (Manage subscription).</li>
         <li><b>Ask us:</b> to see or correct what we hold, or if you have a question about this page, write to <a href="mailto:shwartzshahar23@gmail.com">shwartzshahar23@gmail.com</a>.</li>
       </ul>
 
@@ -92,7 +120,7 @@
       <p>The 3D relief comes from <a href="https://mapterhorn.com/attribution">Mapterhorn</a> and the open elevation sources it lists there, each credited under its own licence. Lines on the map can be wrong, incomplete or out of date, and Pisteo is not a safety device.</p>
 
       <h2>Children</h2>
-      <p>Public ride plans are for adults only, and your profile says whether you are one.</p>
+      <p>Your profile says whether you are 18 or older. If you have not said so, Pisteo shares your live position with your trips only until you choose otherwise, and you cannot share a day or a ride plan with anyone with a profile.</p>
 
       <h2>Changes</h2>
       <p>If this page changes in a way that matters, the date at the top changes and the app tells you.</p>
